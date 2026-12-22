@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+        <title>روز پدر مبارک</title>
+
+        <style>
+            body {
+                margin: 0;
+                background: #071426;
+                color: white;
+                font-family: Tahoma;
+                text-align: center;
+            }
+            .hero {
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                background: linear-gradient(rgba(0, 0, 0, 0.55),rgba(0, 0, 0, 0.75)),url("father.jpt.jpg");
+
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+            }
+            h1 {
+                color: #ffd166;
+                font-size: 45px;
+                text-shadow: 0 0 20px gold;
+            }
+            p {
+                font-size: 22px;
+                line-height: 2;
+            }
+            button {
+                background: #dba932;
+                color: #071426;
+                border: none;
+                padding: 16px 30px;
+                border-radius: 30px;
+                font-size: 18px;
+                cursor: pointer;
+            }
+            .star {
+                position: fixed;
+                color: gold;
+                font-size: 20px;
+                animation: twinkle 2s infinite alternate;
+                pointer-events: none;
+            }
+            @keyframes twinkle {
+                from {
+                    opacity: 0.2;
+                    transform: scale(0.7);
+                }
+                to {
+                    opacity: 1;
+                    transform: scale(1.4);
+                }
+            }
+            .letter{
+                margin: 30px;
+                cursor: pointer;
+                font-size: 30px;
+            }
+            .envelop{
+                font-size: 100px;
+                animation: glow 2s infinite alternate;
+            }
+            .letter p {
+                font-size: 20px;
+                color: gold;
+            }
+            .envelop{
+                display: inline-block;
+                transition: transform 1s ease;
+            }
+            .letter.open .envelop{
+                transform: rotateY(360deg); scale(1.2);
+            }
+            #myLetter{
+                animation: letterShow 1,5s ease;
+            }
+            @keyframes letterShow {
+                from{
+                    opacity: 0;
+                    transform: translateY(30px);
+                }
+                to{
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="hero">
+            <h1>روزت مبارک پدر❤❤</h1>
+            <p>
+                تقدیم به مرد بزرگ زندگی من
+                <br>
+                پدر عزیزم😘
+            </p>
+            <button onclick="showMessage()">
+                باز کردن پیام ویژه💖💖
+            </button>
+            <div class="letter" onclick="openLetter()">
+            <div class="envelope">📧</div>
+            <p>برای پدرم;یک نامه ویژه💖💖 بزن روی پاکت</p>
+        </div>
+    <div id="myLetter" style="display: none;">
+        <h2>پدر عزیزم 💖</h2>
+        <p>تو بزرگترین تکیه گاه زندگی من هستی.</p>
+        <p>روزت مبارک پدرم💖😘</p>
+    </div>
+        <script>
+            function showMessage(){
+                alert("پدر عزیزم تو قهرمان زندگی منی .بودنت بزرگترین دلگرمی و افتخار من است. امیدوارم همیشه سالم وسر بلند باشی.خیلی دوست دارم😘😘❤🎉")
+            }
+            function openLetter(){
+                document.getElementById("myLetter").style.display = "block";
+            }
+        </script>
+    <div class="star" style="top: 15%; left:20%;">🥰</div>
+    <div class="star" style="top: 30%; left:80%;">🥰</div>
+    <div class="star" style="top: 65%; left:15%;">🥰</div>
+    <div class="star" style="top: 75%; left:75%;">🥰</div>
+    <div class="star" style="top: 45%; left:50%;">🥰</div>
+    <div class="star" style="top: 10%; left:60%;">🥰</div>
+    </body>
+</html>
